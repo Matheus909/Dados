@@ -1,0 +1,34 @@
+#include <stdio.h>
+int main() {
+	int idade = 18;
+	float peso = 70.0;
+	char inicial = 'M';
+	char nome[] = "Matheus";
+	char cidade[] = "Campo Grande";
+	char pais[] = "Brasil";
+	float altura = 1.85;
+	char genero[] = "Masculino";
+	char email[] = "matheusdesgomes@gmail.com";
+	char hobby[] = "Jogar";
+	char estado_civil[] = "solteiro";
+	char estado[] = "Mato_Grosso_do_Sul";
+	int ano_nascimento = 2006;
+	float media_notas = 10;
+
+	printf("Idade: %d\n", idade);
+	printf("Peso: %.1f\n", peso);
+	printf("Inicial: %c\n", inicial);
+	printf("Nome: %s\n", nome);
+	printf("Altura: %.2f\n", altura);
+	printf("Cidade: %s\n", cidade);
+	printf("Pais: %s\n", pais);
+	printf("Genero: %s\n", genero);
+	printf("email: %s\n", email);
+	printf("Hobby: %s\n", hobby);
+	printf("estado_civil: %s\n", estado_civil);
+	printf("estado: %s\n", estado);
+	printf("ano_nascimento: %d\n", ano_nascimento);
+	printf("media_notas: %.2f\n", media_notas);
+	
+	return 0;
+}
