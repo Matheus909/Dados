@@ -11,6 +11,7 @@ int main() {
 	char email[] = "matheusdesgomes@gmail.com";
 	char hobby[] = "Jogar";
 	char estado_civil[] = "solteiro";
+	char profissao[] = "estudante";
 	char estado[] = "Mato_Grosso_do_Sul";
 	int ano_nascimento = 2006;
 	float media_notas = 10;
@@ -29,6 +30,7 @@ int main() {
 	printf("estado: %s\n", estado);
 	printf("ano_nascimento: %d\n", ano_nascimento);
 	printf("media_notas: %.2f\n", media_notas);
+	printf("profissao: %s\n", profissao);
 	
 	return 0;
 }
